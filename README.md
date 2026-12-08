@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mbr.business">mbr.business</a> · <a href="https://nair.mn">nair.mn</a> · <a href="https://juraan.com">juraan.com</a> · <a href="https://nailyork.khatun.studio">nail york</a> · <a href="https://khatun.studio/work">more work</a>
+  <a href="https://mbr.business">mbr.business</a> · <a href="https://nair.mn">nair.mn</a> · <a href="https://juraan.com">juraan.com</a> · <a href="https://khatun.studio/work">more work</a>
 </p>
 
 <p align="center">
