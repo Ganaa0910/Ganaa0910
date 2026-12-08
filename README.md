@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./aura_dark.webp">
-    <img src="./aura_light.webp" alt="Gray, in blackletter halftone, beside a winged diffuse-light form drifting on paper" width="100%"/>
+    <img src="./aura_light.webp" alt="Gray, in gothic halftone, beside a winged diffuse-light form drifting on paper" width="100%"/>
   </picture>
 </p>
 
