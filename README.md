@@ -5,11 +5,4 @@
   </picture>
 </p>
 
-<p align="center">
-  Agents, servers, screens. I build all three, end to end.
-  A business paper publishes on <a href="https://mbr.business">mbr.business</a>.
-  Ceremonies get booked through <a href="https://nair.mn">nair.mn</a>.
-  A sculptor keeps the archive at <a href="https://juraan.com">juraan.com</a>.
-  The studio is <a href="https://khatun.studio">khatun.studio</a>; the back office it's building for small shops is <a href="https://konsool.khatun.studio">konsool</a>.
-  Write to <a href="mailto:gray@khatun.studio">gray@khatun.studio</a>, or find me on <a href="https://linkedin.com/in/gan-erdene-mishigsuren-854290329">linkedin</a>.
-</p>
+Engineer in Ulaanbaatar, working across AI, infrastructure and interface. I build whole systems: schema, API, admin, front end, and the servers they run on. [mbr.business](https://mbr.business) is a business news platform with its own newsroom console and two-factor sign-in, on Cloudflare Workers and Postgres. [nair.mn](https://nair.mn) left Sanity for a custom console that takes bookings from the site to the calendar. [juraan.com](https://juraan.com) is a sculptor's portfolio on SvelteKit at the edge. One shared auth and admin kit sits under all of them, and I operate the servers myself: Postgres, backups, analytics, tunnels. Now building [Konsool](https://konsool.khatun.studio) at [Khatun Studio](https://khatun.studio): agents that work on a business's own data through scoped, read-only access. TypeScript, Next.js, Astro, Hono, tRPC, Postgres, Cloudflare, Claude API, GLSL. [gray@khatun.studio](mailto:gray@khatun.studio) · [LinkedIn](https://linkedin.com/in/gan-erdene-mishigsuren-854290329)
