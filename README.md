@@ -6,9 +6,10 @@
 </p>
 
 <p align="center">
-  <a href="https://mbr.business">mbr.business</a> · <a href="https://nair.mn">nair.mn</a> · <a href="https://juraan.com">juraan.com</a> · <a href="https://khatun.studio/work">more work</a>
-</p>
-
-<p align="center">
-  <a href="https://khatun.studio">khatun.studio</a> · <a href="https://konsool.khatun.studio">konsool</a> · <a href="https://linkedin.com/in/gan-erdene-mishigsuren-854290329">linkedin</a> · <a href="mailto:gray@khatun.studio">gray@khatun.studio</a>
+  Agents, servers, screens. I build all three, end to end.
+  A business paper publishes on <a href="https://mbr.business">mbr.business</a>.
+  Ceremonies get booked through <a href="https://nair.mn">nair.mn</a>.
+  A sculptor keeps the archive at <a href="https://juraan.com">juraan.com</a>.
+  The studio is <a href="https://khatun.studio">khatun.studio</a>; the back office it's building for small shops is <a href="https://konsool.khatun.studio">konsool</a>.
+  Write to <a href="mailto:gray@khatun.studio">gray@khatun.studio</a>, or find me on <a href="https://linkedin.com/in/gan-erdene-mishigsuren-854290329">linkedin</a>.
 </p>
