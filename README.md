@@ -5,4 +5,10 @@
   </picture>
 </p>
 
-I build the whole thing. The agents that do the work. The structure that tells them how. The infrastructure underneath, the product around it, and the part you actually see. It's one system, so I build it as one. Right now that's [Konsool](https://konsool.khatun.studio), made at [Khatun Studio](https://khatun.studio): a back office where agents carry a business's daily work, on its own data. The poster above is the shader from my terminal. In there, it moves to my music. Ulaanbaatar · [gray@khatun.studio](mailto:gray@khatun.studio) · [LinkedIn](https://linkedin.com/in/gan-erdene-mishigsuren-854290329)
+I build the whole thing: the agents, the infrastructure under them, and the part you actually see.
+
+Right now that's [Konsool](https://konsool.khatun.studio), a back office where agents carry a business's daily work. Made at [Khatun Studio](https://khatun.studio).
+
+The poster is my terminal's shader. In there, it moves to my music.
+
+Ulaanbaatar · [gray@khatun.studio](mailto:gray@khatun.studio) · [LinkedIn](https://linkedin.com/in/gan-erdene-mishigsuren-854290329)
